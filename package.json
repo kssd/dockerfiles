@@ -34,6 +34,6 @@
   },
   "devDependencies": {
     "markdownlint-cli2": "^0.24.1",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   }
 }
